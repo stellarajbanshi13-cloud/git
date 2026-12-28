@@ -2,3 +2,4 @@ I'm learning git.
 abcd
 i'm 20 years old
 this line should not have been committed.
+this is our training class
